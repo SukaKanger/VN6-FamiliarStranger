@@ -1,0 +1,27 @@
+{
+    "expansion": false,
+    "google_play_key": null,
+    "google_play_salt": null,
+    "heap_size": null,
+    "icon_name": "\u65e7\u8bc6 \u00b7 Once Known",
+    "include_pil": false,
+    "include_sqlite": false,
+    "key_alias": "onceknown",
+    "key_password": "__PENDING__",
+    "keystore": "D:/Desktop/JAVAKS/sukavn-key/OnceKnown-key.jks",
+    "keystore_password": "__PENDING__",
+    "layout": null,
+    "name": "\u65e7\u8bc6 \u00b7 Once Known",
+    "numeric_version": 12802,
+    "orientation": "sensorLandscape",
+    "package": "com.sukakanger.jiushi",
+    "permissions": [
+        "VIBRATE"
+    ],
+    "source": false,
+    "store": "none",
+    "update_always": true,
+    "update_icons": true,
+    "update_keystores": false,
+    "version": "1.28.2-5-beta"
+}
